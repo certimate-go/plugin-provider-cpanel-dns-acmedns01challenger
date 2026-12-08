@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "cpanel",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.cpanel-dns.access.serverUrl.label",
+        "placeholderKey": "plugin.cpanel-dns.access.serverUrl.placeholder",
+        "default": "http://<your-host-addr>:2082/",
+        "required": true,
+        "inputType": "url",
+        "validateWhen": [
+          {
+            "field": "serverUrl",
+            "op": "notIn",
+            "values": [],
+            "validator": "url"
+          }
+        ]
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.cpanel-dns.access.username.label",
+        "placeholderKey": "plugin.cpanel-dns.access.username.placeholder",
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.cpanel-dns.access.apiToken.label",
+        "placeholderKey": "plugin.cpanel-dns.access.apiToken.placeholder",
+        "tooltipKey": "plugin.cpanel-dns.access.apiToken.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.cpanel-dns.access.allowInsecureConnections.label"
+      }
+    ]
+  }
+}
