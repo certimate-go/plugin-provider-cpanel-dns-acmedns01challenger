@@ -1,4 +1,13 @@
 {
   "plugin.cpanel-dns.name": "cPanel",
-  "plugin.cpanel-dns.description": "ACME DNS-01 via cPanel."
+  "plugin.cpanel-dns.description": "ACME DNS-01 via cPanel.",
+  "plugin.cpanel-dns.access.name": "cPanel",
+  "plugin.cpanel-dns.access.serverUrl.label": "cPanel server URL",
+  "plugin.cpanel-dns.access.serverUrl.placeholder": "Please enter cPanel server URL",
+  "plugin.cpanel-dns.access.username.label": "cPanel username",
+  "plugin.cpanel-dns.access.username.placeholder": "Please enter cPanel username",
+  "plugin.cpanel-dns.access.apiToken.label": "cPanel API token",
+  "plugin.cpanel-dns.access.apiToken.placeholder": "Please enter cPanel API token",
+  "plugin.cpanel-dns.access.apiToken.tooltip": "For more information, see <a href=\"https://docs.cpanel.net/cpanel/security/manage-api-tokens-in-cpanel/\" target=\"_blank\">https://docs.cpanel.net/cpanel/security/manage-api-tokens-in-cpanel/</a>",
+  "plugin.cpanel-dns.access.allowInsecureConnections.label": "Allow insecure SSL/TLS connections"
 }
